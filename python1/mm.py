@@ -1,0 +1,7 @@
+print("Sultonov","muhammadazizxon",16,"yosh")
+print(23+123)
+print("salom","ozim","bilmadm" )
+print("nimaga","nima uchun","gap","chunarsiz",sep=" -£@")
+print("man muhammad, \nustozim Azizbek")
+print("hello","evryone","my","name","aziz2",sep="_*", end="--->")
+print("my","techer","Azizbek")
